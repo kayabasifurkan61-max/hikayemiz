@@ -1,0 +1,303 @@
+{
+  "general": {
+    "coupleNames": {
+      "first": "Furkan",
+      "second": "Hira"
+    },
+    "meetingDate": "2026-08-23T00:00:00",
+    "relationshipDate": "2026-08-24T00:00:00",
+    "relationshipStartDate": "2026-08-24T00:00:00",
+    "myBirthday": {
+      "day": 25,
+      "month": 5,
+      "year": 2009,
+      "label": "BENİM DOĞUM GÜNÜM",
+      "name": "Furkan"
+    },
+    "partnerBirthday": {
+      "day": 22,
+      "month": 8,
+      "year": 2011,
+      "label": "ONUN DOĞUM GÜNÜ",
+      "name": "Hira"
+    },
+    "heroTitle": "Bir ömür boyu,\nTek bir hikâye.",
+    "heroSubtitle": "23 Ağustos'ta başlayan sonsuz bir yolculuk.",
+    "specialMessage": "Her güzel hikâyenin bir başlangıcı vardır. Bizimkini birlikte yazıyoruz.",
+    "specialMessageAuthor": "Sonsuz sevgimle,",
+    "timezone": "Europe/Istanbul"
+  },
+  "poems": [
+    {
+      "id": 1,
+      "number": "01",
+      "title": "Derler ki",
+      "date": "23 Ağustos 2026",
+      "excerpt": "meydanlarda hiç yenilmedi.",
+      "content": "Derler ki\n\nmeydanlarda hiç yenilmedi.\n\nAma insan kalbi başka bir cephe,\norada ne harita var\nne de kesin bir zafer.\n\nBelki o da bir akşam\nsessizce düşünmüştür\naşkın karşısında\nen güçlü iradenin bile\nyumuşayabileceğini.\n\nÇünkü bazı savaşlar\ntopla tüfekle değil,\nbir çift gözle başlar.\n\nBir geminin kaptanı gibiydim,\nen çok denizi severdim…\nTa ki kahverengi toprak gözlerini\nufkumda doğarken görene dek.\n\nO gün anladım;\nbazı limanlar haritada değil,\nbir çift gözde saklıdır.\n\nAtatürk’ün tek kaybettiği savaş aşkmış derler,\nsen tek gülüşünle kazanırsın o yüzden.\nGel, hayatımın en güzel mağlubiyeti ol.\n\nVe ben diyorum ki;\neğer yenileceksem bir gün,\nbu senin gülüşüne olsun.\nTarihe geçecek bir zafer değil belki,\nama kalbimde\nen güzel mağlubiyet olsun.",
+      "author": "FuRKaN",
+      "dedication": "Bu şiir sana.",
+      "category": "Aşk"
+    }
+  ],
+  "music": [
+    {
+      "id": 1787649633146,
+      "title": "Göksel - Gülmek İçin Yaratılmış (Official Audio)",
+      "artist": "Bizim Şarkımız",
+      "src": "https://www.youtube.com/watch?v=bS4E_t6BVQI",
+      "cover": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=400&q=80",
+      "durationSeconds": 200,
+      "ambientColor": "#FF4D6D",
+      "sourceType": "youtube",
+      "youtubeId": "bS4E_t6BVQI"
+    },
+    {
+      "id": 1787649929244,
+      "title": "Canım",
+      "artist": "FuRKaN",
+      "src": "/uploads/canim-1787649914410-238943940.mp3",
+      "cover": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=400&q=80",
+      "durationSeconds": 200,
+      "ambientColor": "#FF4D6D",
+      "sourceType": "audio"
+    },
+    {
+      "id": 1787649955874,
+      "title": "Gözü Kara",
+      "artist": "Bizim Şarkımız",
+      "src": "/uploads/Demet___zdemir_-_G__z___Kara__Official_Video__-_Tiizz_Records__320k_-1787649934363-376542152.mp3",
+      "cover": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=400&q=80",
+      "durationSeconds": 200,
+      "ambientColor": "#FF4D6D",
+      "sourceType": "audio"
+    },
+    {
+      "id": 1787649985490,
+      "title": "Sen Benim ",
+      "artist": "FuRKaN",
+      "src": "/uploads/Sen_Benim-1787649959910-882583110.mp3",
+      "cover": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=400&q=80",
+      "durationSeconds": 200,
+      "ambientColor": "#FF4D6D",
+      "sourceType": "audio"
+    }
+  ],
+  "photos": [
+    {
+      "id": 1787650118422,
+      "image": "https://scontent-otp1-1.xx.fbcdn.net/v/t1.15752-9/784766500_1097854296258741_4120864183140754908_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=Hy5iHuunqiIQ7kNvwH3jUsR&_nc_oc=AdrggYQYSWsE7DEZNwF46A27cgy4xgDMlYZUmEMpGpmpBeYZpYXbURF7HROrPhhrSjo&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-otp1-1.xx&_nc_ss=7a22e&oh=03_Q7cD6AG-VwYy7dwmrBloZZcCEJQYWfrNzrNTWS84wtM-ZUknSA&oe=6AB4D885",
+      "title": "",
+      "date": "Ağustos 2026",
+      "description": "",
+      "location": "Hiramın Kalbi",
+      "aspectRatio": "tall"
+    },
+    {
+      "id": 1787650141436,
+      "image": "https://scontent-otp1-1.xx.fbcdn.net/v/t1.15752-9/784350492_2036362123908024_2474254375535657805_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=CivleacKIFsQ7kNvwGRzQVe&_nc_oc=AdrGaCSKPgP_3_rImSfGUa5P3dteztNBMxYDDrYgqgC9HvsGtjgHedJOEL0-aaUyWT0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-otp1-1.xx&_nc_ss=7a22e&oh=03_Q7cD6AHex4ZnllONTdRP20u9k9bnMApf6hCLEflrbzhIFwwPXw&oe=6AB4B47B",
+      "title": "",
+      "date": "Ağustos 2026",
+      "description": "",
+      "location": "Hiramın Kalbi",
+      "aspectRatio": "tall"
+    },
+    {
+      "id": 1787650159608,
+      "image": "https://scontent-otp1-1.xx.fbcdn.net/v/t1.15752-9/783027786_1372139631948056_5780699016496325969_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=CF80GGog8d4Q7kNvwEZp3np&_nc_oc=AdpU1B__UA7yQsZMbsKJ98H_zFcKhqBXZ7_ZNN93UuLgTJmpreDftHXpG8nH6-PO6XM&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-otp1-1.xx&_nc_ss=7a22e&oh=03_Q7cD6AHkADTR79VbowRr-dDF7KRBtV5lqgf_Y-8RlGICOE9HpQ&oe=6AB4BBF9",
+      "title": "",
+      "date": "Ağustos 2026",
+      "description": "",
+      "location": "Hiramın Kalbi",
+      "aspectRatio": "tall"
+    },
+    {
+      "id": 1787650171750,
+      "image": "https://scontent-otp1-1.xx.fbcdn.net/v/t1.15752-9/784424983_1414529113861559_2658328950779261266_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=pbWYLHibvj8Q7kNvwEye_oN&_nc_oc=Adq16Ftc9vXif4PBLsfrqm1wmVvelOkJ-Y5pvHCptaUaQdISH9WCKxKnmfmTPyE5AXc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-otp1-1.xx&_nc_ss=7a22e&oh=03_Q7cD6AFEtwV6ZKjssXThQJivo59IyaPum7y1_gvkiDPYnRyEbQ&oe=6AB4C28B",
+      "title": "",
+      "date": "Ağustos 2026",
+      "description": "",
+      "location": "",
+      "aspectRatio": "tall"
+    },
+    {
+      "id": 1787650183087,
+      "image": "https://scontent-otp1-1.xx.fbcdn.net/v/t1.15752-9/784325610_1102586112477188_4497414466002905368_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=dOa1TyXE1dQQ7kNvwEVAY3x&_nc_oc=AdrBx-_ho6hIGXrelP5iW6Beq6OFbn-PV7TAEioySI1VU4881Exoz8S8oXh5QQQpBcY&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-otp1-1.xx&_nc_ss=7a22e&oh=03_Q7cD6AEDs3NaWbOyKq69RZI_eaz2XKJwAopyzpXt0skAeAGwAg&oe=6AB4B6E6",
+      "title": "",
+      "date": "Ağustos 2026",
+      "description": "",
+      "location": "",
+      "aspectRatio": "tall"
+    },
+    {
+      "id": 1787650193879,
+      "image": "https://scontent-otp1-1.xx.fbcdn.net/v/t1.15752-9/784614431_1759047188555374_5315931685314242334_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=vU9W8T1mcEEQ7kNvwFnkbZ5&_nc_oc=Adp_oL0W8YEJpd8a0BK6ZHkJj-LnwkD5O7PM2F9EeobHsoUIkXGoAfVGE7KOu3Sffio&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-otp1-1.xx&_nc_ss=7a22e&oh=03_Q7cD6AHZqco7DjSF2ReWdn7LW0Czfa7BMNL7vsgYf_vlo5QE4w&oe=6AB4E344",
+      "title": "",
+      "date": "Ağustos 2026",
+      "description": "",
+      "location": "",
+      "aspectRatio": "tall"
+    },
+    {
+      "id": 1787650205695,
+      "image": "https://scontent-otp1-1.xx.fbcdn.net/v/t1.15752-9/782997128_1731220524805118_4458157890210198521_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=1awaMfUsgNMQ7kNvwHB8qSt&_nc_oc=AdqOBdfRhgeGXzaW2eFFxt7dC_FAgdwvRxahmukDdntw1pZ3ZAELmT70pWYryVxlRIE&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-otp1-1.xx&_nc_ss=7a22e&oh=03_Q7cD6AE3EHrG-JjhGxU9JIg_AhIVT4GbaF8AUTn0vJt1Gz2LBg&oe=6AB4D30E",
+      "title": "",
+      "date": "Ağustos 2026",
+      "description": "",
+      "location": "",
+      "aspectRatio": "tall"
+    },
+    {
+      "id": 1787650933854,
+      "image": "https://scontent-otp1-1.xx.fbcdn.net/v/t1.15752-9/784902680_995452370171293_4731858118747159041_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=gc_KQUsOFyEQ7kNvwG8VTmg&_nc_oc=AdpfQws_A0zCoPD-9V_bNt3Q9ntPpKjFosC0KgG4UUH5Ya1Hpj3O7hbrp3vpQskharI&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-otp1-1.xx&_nc_ss=7a22e&oh=03_Q7cD6AFWlLepZn7cHRsH1fyJXYFpJcFQWi36d_wIV5D-yisJTg&oe=6AB4BF1A",
+      "title": "",
+      "date": "Ağustos 2026",
+      "description": "",
+      "location": "ATAMM",
+      "aspectRatio": "tall"
+    },
+    {
+      "id": 1787650947138,
+      "image": "https://scontent-otp1-1.xx.fbcdn.net/v/t1.15752-9/783424059_2634078960344429_4661263499928541233_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=MnV0I6hBn1AQ7kNvwEqQ24T&_nc_oc=Adp_PCmJ5ARYJuM1aKk8oEy0ZPnbUfkjl7gdn_WvDIO3dZvSh3ukp5qyc5upu1Bqf2g&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-otp1-1.xx&_nc_ss=7a22e&oh=03_Q7cD6AF24i-V1G8NycQsorYOp-TYHiB9VY4VLoDC6owvtFZWwg&oe=6AB4C4B9",
+      "title": "",
+      "date": "Ağustos 2026",
+      "description": "",
+      "location": "İstanbul",
+      "aspectRatio": "tall"
+    },
+    {
+      "id": 1787650964625,
+      "image": "https://scontent-otp1-1.xx.fbcdn.net/v/t1.15752-9/783506456_1380357280176257_5929882090114212760_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=5cBgCC_S4PwQ7kNvwFwjKBD&_nc_oc=AdoXS7Py9MXu5VSBI1Mrt0Hqfx7w2ui2y_EaiKN9rbORuB3slopeSB42TzHcJJLSIkk&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-otp1-1.xx&_nc_ss=7a22e&oh=03_Q7cD6AEMsVgl-LRJ3xkJKebdRUoLQjxiM5EUgylfvqux2GLHRA&oe=6AB4EEFE",
+      "title": "",
+      "date": "Ağustos 2026",
+      "description": "",
+      "location": "İstanbul",
+      "aspectRatio": "square"
+    },
+    {
+      "id": 1787650990162,
+      "image": "https://scontent-otp1-1.xx.fbcdn.net/v/t1.15752-9/783506456_1380357280176257_5929882090114212760_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=5cBgCC_S4PwQ7kNvwFwjKBD&_nc_oc=AdoXS7Py9MXu5VSBI1Mrt0Hqfx7w2ui2y_EaiKN9rbORuB3slopeSB42TzHcJJLSIkk&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-otp1-1.xx&_nc_ss=7a22e&oh=03_Q7cD6AEMsVgl-LRJ3xkJKebdRUoLQjxiM5EUgylfvqux2GLHRA&oe=6AB4EEFE",
+      "title": "",
+      "date": "Ağustos 2026",
+      "description": "",
+      "location": "İstanbul",
+      "aspectRatio": "square"
+    },
+    {
+      "id": 1787651025037,
+      "image": "https://scontent-otp1-1.xx.fbcdn.net/v/t1.15752-9/783685705_1616030143370915_2715176510287463108_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=ZYAxdrIU9goQ7kNvwF-FPoA&_nc_oc=AdqzU9naZfyX2jhDfWQ1VQai6fuZI8soozb938DLOAkPTy00b073B_tsaD6sixhDtK8&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-otp1-1.xx&_nc_ss=7a22e&oh=03_Q7cD6AHEVFZSfywEIRSVHoh-OE0EPrjpg0HlkYbyIxxONxq73Q&oe=6AB4DEDD",
+      "title": "",
+      "date": "Ağustos 2026",
+      "description": "",
+      "location": "İstanbul",
+      "aspectRatio": "tall"
+    },
+    {
+      "id": 1787651033744,
+      "image": "https://scontent-otp1-1.xx.fbcdn.net/v/t1.15752-9/784074464_1391676529589454_8186894772461958454_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=pWHYUP-VCE4Q7kNvwF0JbLs&_nc_oc=AdpfJqxPqw7FOlgbuOL60TQYoyoNI6ryAVrJDzY4fKOSfRL-foU7hueSHZg1WnHF4oU&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-otp1-1.xx&_nc_ss=7a22e&oh=03_Q7cD6AFFR2cTc4Oxzwu3UrdEtewSuMRJiTE9KbY4sRhPAw6a2Q&oe=6AB4EE34",
+      "title": "",
+      "date": "Ağustos 2026",
+      "description": "",
+      "location": "İstanbul",
+      "aspectRatio": "tall"
+    },
+    {
+      "id": 1787651043777,
+      "image": "https://scontent-otp1-1.xx.fbcdn.net/v/t1.15752-9/783588738_4120158428281462_7142193575000942040_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=C-VNd14uXn0Q7kNvwEKPeVM&_nc_oc=AdpQcw9dzEdOqcXJ2pm9tBWHrz50Fn0cGeoHOE3R5gH3caJsc_-8ufR0t8QsrFnql5I&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-otp1-1.xx&_nc_ss=7a22e&oh=03_Q7cD6AG1FRyiu2bbPxm-n2EkV114IGtEIBeI_wusgoVyOKvGhg&oe=6AB4DD83",
+      "title": "",
+      "date": "Ağustos 2026",
+      "description": "",
+      "location": "İstanbul",
+      "aspectRatio": "tall"
+    },
+    {
+      "id": 1787651052772,
+      "image": "https://scontent-otp1-1.xx.fbcdn.net/v/t1.15752-9/783671710_1051998777575675_1092668838138384797_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=adHAPfA1SnEQ7kNvwHSit1k&_nc_oc=AdqyFFqNX7T-z3gap5c73iZTFfFPwwuLnTCxWHfrUtKFAq9yGr1kRhjeu-P0MBE-L3k&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-otp1-1.xx&_nc_ss=7a22e&oh=03_Q7cD6AGw6rDvjB9pZTkMJyX3SmTstPIR5oCAd9FDJwuR71M2QA&oe=6AB4BD57",
+      "title": "",
+      "date": "Ağustos 2026",
+      "description": "",
+      "location": "İstanbul",
+      "aspectRatio": "tall"
+    },
+    {
+      "id": 1787651061511,
+      "image": "https://scontent-otp1-1.xx.fbcdn.net/v/t1.15752-9/782123819_1868487987454614_1206948425995962468_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=kpKtTXSTD6wQ7kNvwElDHR9&_nc_oc=AdrYUuS3GGEHoZvS6IysgLVZtNvQHOYQH1_mJ46fh43dvW9w7gfOXlZvWzfPOZ_u2YU&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-otp1-1.xx&_nc_ss=7a22e&oh=03_Q7cD6AFIqYB31f3bW50b00QWSsUV1dHjbcMPEN3i6L4-JqvQ9w&oe=6AB4C76E",
+      "title": "",
+      "date": "Ağustos 2026",
+      "description": "",
+      "location": "İstanbul",
+      "aspectRatio": "tall"
+    },
+    {
+      "id": 1787651073122,
+      "image": "https://scontent-otp1-1.xx.fbcdn.net/v/t1.15752-9/785978774_1779514869960810_5999347597545828228_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=IHtPUi632hsQ7kNvwG2BqdN&_nc_oc=AdokkksdTv064FmIGzySgbehEZKDJJM3iFYX78iLdXsGnNJMypiqtM4z56_75EoJPg4&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-otp1-1.xx&_nc_ss=7a22e&oh=03_Q7cD6AEDpzIoA3Uf-vcB8Uk6_GMziVRWBzNYot2l40OG07dRsw&oe=6AB4E4AA",
+      "title": "",
+      "date": "Ağustos 2026",
+      "description": "",
+      "location": "İstanbul",
+      "aspectRatio": "tall"
+    }
+  ],
+  "timeline": [
+    {
+      "id": 1,
+      "stepNumber": "01",
+      "date": "23 Ağustos 2026",
+      "title": "TANIŞMA",
+      "description": "İlk gün seni gördüğün zaman hoşlanmıştım ama sana yazmaktan çekiniyordum ",
+      "image": "",
+      "location": "İlk Karşılaşma"
+    },
+    {
+      "id": 2,
+      "stepNumber": "02",
+      "date": "24 Ağustos 2026",
+      "title": "SEVGİLİ OLMA",
+      "description": "Birlikte yeni bir sayfa açtığımız gün. 'Biz' olduğumuz,  geleceğe birlikte adım attığımız o eşsiz dönüm noktası.",
+      "image": "",
+      "location": "Kalbimizin Merkezi"
+    }
+  ],
+  "traits": [
+    {
+      "id": 1,
+      "iconName": "Music",
+      "title": "Müzik",
+      "description": "Aynı şarkıyı saatlerce sıkılmadan dinleyebilmemiz ve aynı melodide ortak bir duyguya kapılabilmemiz."
+    },
+    {
+      "id": 3,
+      "iconName": "Coffee",
+      "title": "Kahve",
+      "description": "Sabahın ilk yudumunda veya akşamın sakin anında paylaşılan sıcacık bir fincanın huzuru."
+    }
+  ],
+  "loveNotes": [
+    {
+      "id": 1,
+      "date": "Sana Dair",
+      "content": "Hayatımın en güzel anılarını seninle biriktirdiğim için kendimi her gün şanslı hissediyorum. Yanımda olduğun her an dünya daha sakin ve daha anlamlı.",
+      "sender": "F.",
+      "accent": "rose"
+    },
+    {
+      "id": 2,
+      "date": "Küçük Bir Hatırlatma",
+      "content": "Günün ne kadar yoğun ya da yorucu geçerse geçsin; senin bir tek tebessümün bütün yorgunlukları unutturmaya yeter.",
+      "sender": "F.",
+      "accent": "gold"
+    },
+    {
+      "id": 3,
+      "date": "Bizim İçin",
+      "content": "Birlikte yürüdüğümüz bu yolun her adımı, geçmişte kalan tüm anılar ve gelecekte bizi bekleyen tüm güzellikler için sonsuz teşekkürler.",
+      "sender": "F.",
+      "accent": "stone"
+    }
+  ],
+  "customCode": {
+    "css": "",
+    "js": "",
+    "html": ""
+  }
+}
